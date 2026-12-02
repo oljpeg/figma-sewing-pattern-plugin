@@ -1,0 +1,9 @@
+{
+  "name": "Sewing Pattern Plan",
+  "id": "sewing-pattern-plan-dev",
+  "api": "1.0.0",
+  "main": "dist/code.js",
+  "ui": "dist/index.html",
+  "editorType": ["figma"],
+  "documentAccess": "dynamic-page"
+}
